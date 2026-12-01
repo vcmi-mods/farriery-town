@@ -4,7 +4,7 @@
 		"female" : false,
 		"texts" : {
 			"name" : "Minore",
-			"biography" : "Minoure has always liked to play with the minds of her enemies, which is why she was always able to get out of even the worst situations. Banished from her hometown of Bracada for practicing forbidden magic, she found a place at the side of Castor, who appreciated her unusual abilities and appointed her the commander of his army.",
+			"biography" : "Minore has always liked to play with the minds of her enemies, which is why she was always able to get out of even the worst situations. Banished from her hometown of Bracada for practicing forbidden magic, she found a place at the side of Kastore, who appreciated her unusual abilities and appointed her the commander of his army.",
 			"specialty" : {
 				"description" : "Hero can cast the Berserk spell with increased effectiveness",
 				"tooltip" : "Spell Bonus: Berserk",

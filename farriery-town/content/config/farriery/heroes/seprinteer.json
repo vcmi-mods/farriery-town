@@ -4,7 +4,7 @@
 		"female" : true,
 		"texts" : {
 			"name" : "Seprinteer",
-			"biography" : "In his youth, Seprinteer went on many expeditions with the other goblins of Krewlod. During one of them, he found a thrower hidden in a deep cave. He learned to use it very quickly. Wielding his new weapon, he could wander wherever he wanted, because no monster was enough of a challenge for him. It was natural for him to join Castore's army as a high-ranking leader.",
+			"biography" : "In his youth, Seprinteer went on many expeditions with the other goblins of Krewlod. During one of them, he found a thrower hidden in a deep cave. He learned to use it very quickly. Wielding his new weapon, he could wander wherever he wanted, because no monster was enough of a challenge for him. It was natural for him to join Kastore's army as a high-ranking leader.",
 			"specialty" : {
 				"description" : "Increases Speed of any Grunt Soldiers or Foot Soldiers by 1 and their Attack and Defense skills by 5% for every 2 levels (rounded up)",
 				"tooltip" : "Creature Bonus: Grunt Soldiers",
