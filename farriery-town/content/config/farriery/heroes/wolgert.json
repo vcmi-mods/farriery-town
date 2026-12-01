@@ -4,7 +4,7 @@
 		"female" : true,
 		"texts" : {
 			"name" : "Wolgert",
-			"biography" : "Although he has unusual skills for a zombie (and above all, he can think and plan!). In Dejia he was considered only one of the soldiers. Don wolgert joined Kastore as quickly as he could.",
+			"biography" : "Although he has unusual skills for a zombie (and above all, he can think and plan!). In Deyja he was considered only one of the soldiers. Don wolgert joined Kastore as quickly as he could.",
 			"specialty" : {
 				"description" : "Increases Speed of any Cyber Deads or Cyber Zombies by 1 and their Attack and Defense skills by 5% for every level (rounded up)",
 				"tooltip" : "Creature Bonus: Cyber Deads",

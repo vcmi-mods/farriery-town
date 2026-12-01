@@ -5,7 +5,7 @@
 
 		"texts" : {
 			"name" : "Charity",
-			"biography" : "Charity was a great necromancer, but after the devils' attack on Antadari, her guild was completely destroyed. She wandered around the world until King Castore asked her to join his army.",
+			"biography" : "Charity was born in the stables of the Farriery, where her father was master farrier. She learned the healing arts tending to injured steeds, and later to the soldiers they carried home from war. Countless riders and horses alike are alive because of her unselfish devotion, yet she has never accepted payment, refusing to turn her knowledge of the healing arts to personal gain or advancement.",
 			"specialty" : {
 				"description" : "Increases the Attack and Defence of any Tanks or Heavy Tanks for each level attained after 6th level.",
 				"tooltip" : "Creature Bonus: Tanks",

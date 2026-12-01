@@ -4,7 +4,7 @@
 		"female" : false,
 		"texts" : {
 			"name" : "Steraks",
-			"biography" : "Sterax is a mad scientist who became undead due to his experiments, but continues to work and combine magic and science..",
+			"biography" : "Steraks is a mad scientist who became undead due to his experiments, but continues to work and combine magic and science..",
 			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Neuromancy skill.",
 				"tooltip" : "Secondary Skill Bonus: Neuromancy",

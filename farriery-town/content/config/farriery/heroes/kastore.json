@@ -4,7 +4,7 @@
 		"female" : false,
 		"texts" : {
 			"name" : "Kastore",
-			"biography" : "Kastore does not want to reveal his origins to his subjects. What is known is that he is a powerful elf-wizard who knows many secrets of the Ancients. Before the creation of the Celestial Forges, he was the king of Dejia. He plans to conquer the world with the help of Ancient weapons and will stop at nothing to achieve his goal.",
+			"biography" : "Kastore does not want to reveal his origins to his subjects. What is known is that he is a powerful elf-wizard who knows many secrets of the Ancients. Before the creation of the Celestial Forges, he was the king of Deyja. He plans to conquer the world with the help of Ancient weapons and will stop at nothing to achieve his goal.",
 			"specialty" : {
 				"description" : "Casts Chain Lightning with increased effect, based on hero level.",
 				"tooltip" : "Spell Bonus: Chain Lightning",
