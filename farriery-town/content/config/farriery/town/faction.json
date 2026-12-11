@@ -6,7 +6,9 @@
 			"130px" : "farriery/creature-bg-130px"
 		},
 		"name" : "Farriery",
-		"nativeTerrain" : ["dirt"],
+		"nativeTerrain" : [
+			"dirt"
+		],
 		"boat" : "boatFarriery",
 		"town" : {
 			"musicTheme" : [
