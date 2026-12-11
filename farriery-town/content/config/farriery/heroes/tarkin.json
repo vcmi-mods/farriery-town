@@ -51,9 +51,8 @@
 		"specialty" : {
 			"bonuses" : {
 				"landMine" : {
-					"type" : "SPECIAL_SPELL_LEV",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"subtype" : "landMine",
-					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 3
 				}
 			}

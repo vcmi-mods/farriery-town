@@ -6,7 +6,7 @@
 	"version" : "2.1.4",
 	"modType" : "Town",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
 		"2.1.4" : [

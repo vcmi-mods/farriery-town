@@ -52,10 +52,22 @@
 			},
 			"bonuses" : {
 				"faCyberDead" : {
-					"subtype" : "walkingDead"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "walkingDead",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"faCyberZombie" : {
-					"subtype" : "zombieLord"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "zombieLord",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		}

@@ -70,8 +70,11 @@
 				"type" : "SHOOTER"
 			},
 			"deathStare" : {
-				"type" : "DEATH_STARE",
-				"subtype" : "deathStareGorgon",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "deathStare",
+				"addInfo" : {
+					"situation" : "melee"
+				},
 				"val" : 25
 			},
 			"noRetaliation" : {

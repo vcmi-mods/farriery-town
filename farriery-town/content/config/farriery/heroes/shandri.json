@@ -50,9 +50,8 @@
 		"specialty" : {
 			"bonuses" : {
 				"resurrection" : {
-					"type" : "SPECIAL_SPELL_LEV",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"subtype" : "resurrection",
-					"updater" : "TIMES_HERO_LEVEL",
 					"val" : 3
 				}
 			}

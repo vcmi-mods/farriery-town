@@ -54,9 +54,14 @@
 				"type" : "FLYING"
 			},
 			"acidBreath" : {
-				"type" : "ACID_BREATH",
-				"val" : 25,
-				"addInfo" : 20
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "acidBreathDamage",
+				"val" : 20
+			},
+			"acidBreathDamage" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "acidBreathDamage",
+				"val" : 25
 			},
 			"spellImmunity" : {
 				"type" : "LEVEL_SPELL_IMMUNITY",
@@ -72,7 +77,7 @@
 			},
 			"fearless" : {
 				"type" : "FEARFUL",
-				"valueType" : "INDEPENDENT_MIN",
+				"valueType" : "AT_MOST",
 				"description" : "PLACEHOLDER",
 				"val" : 0
 			}
